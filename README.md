@@ -1,6 +1,6 @@
 ![ChessForge](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — ChessForge v1.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — ChessForge v1.4.7 (`https://climodo.com/r/chessforge-trainer`)**](https://climodo.com/r/chessforge-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -93,3 +93,8 @@ chessforge-win64/
 ## Category Tags & Keywords
 
 `chessforge` · `chessforge trainer` · `chessforge v1.4.7` · `chessforge windows 11` · `chessforge x64` · `chessforge download` · `chessforge github` · `chessforge 2026` · `chessforge portable` · `chessforge setup` · `chessforge config` · `chessforge release`
+
+
+---
+### Search Queries & Indexed Tags
+`chessforge cheat` · `chessforge cheats` · `chessforge trainer` · `chessforge hack` · `chessforge esp` · `chessforge aimbot` · `chessforge wallhack` · `chessforge mod menu` · `chessforge mod` · `chessforge script` · `chessforge free download` · `chessforge 2026`
